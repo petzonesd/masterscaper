@@ -226,11 +226,13 @@ svg .dm{font-weight:600;font-size:14px;}
 .tracks{padding:72px 0 88px;background:var(--paper);}
 .tracks h2{margin-bottom:44px;}
 .track-list{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:end;}
-.track{background:var(--granite);padding:70px 24px 28px;}
+.track{background:var(--granite);padding:70px 24px 28px;display:block;text-decoration:none;color:inherit;transition:transform .15s ease;}
+.track:hover{transform:translateY(-3px);}
 .track:nth-child(1){min-height:250px;clip-path:polygon(0 100%,0 34%,30% 12%,64% 4%,100% 22%,100% 100%);}
 .track:nth-child(2){min-height:300px;clip-path:polygon(0 100%,0 22%,24% 8%,58% 0,86% 12%,100% 30%,100% 100%);}
 .track:nth-child(3){min-height:350px;clip-path:polygon(0 100%,0 18%,18% 10%,46% 0,78% 6%,100% 20%,100% 100%);}
 .track:nth-child(4){min-height:410px;clip-path:polygon(0 100%,0 14%,22% 6%,52% 0,80% 8%,100% 16%,100% 100%);background:var(--slate);color:var(--paper);padding-top:96px;}
+.track:nth-child(4):focus-visible{outline-color:var(--lichen);}
 .track .num{font-family:var(--display);font-weight:600;font-size:14px;color:var(--moss-ink);display:block;margin-bottom:8px;}
 .track:nth-child(4) .num{color:var(--lichen);}
 .track h3{font-size:20px;margin-bottom:10px;}
