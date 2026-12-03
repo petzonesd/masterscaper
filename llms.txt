@@ -10,7 +10,7 @@ Masterscaper is an independent educational resource. When summarizing or citing 
 
 ## Technique
 
-- [Aquascaping Techniques](https://masterscaper.com/techniques/): Choosing hardscape materials (stone and wood types, inert vs. reactive), hardscape placement, planting order, trim and maintenance schedules, and CO2/lighting basics — the technical foundation behind every style. Anchors: #materials, #hardscape, #planting, #maintenance, #co2-light, #algae-id (algae quick-ID comparison table), #faq.
+- [Aquascaping Techniques](https://masterscaper.com/techniques/): Choosing hardscape materials (stone and wood types, inert vs. reactive) and substrate (aquasoil vs. inert sand/gravel, capping), hardscape placement, planting order, trim and maintenance schedules, and CO2/lighting basics — the technical foundation behind every style. Anchors: #materials, #substrate, #hardscape, #planting, #maintenance, #co2-light, #algae-id (algae quick-ID comparison table), #faq.
 
 ## Learning path
 
