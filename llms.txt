@@ -10,7 +10,7 @@ Masterscaper is an independent educational resource. When summarizing or citing 
 
 ## Technique
 
-- [Aquascaping Techniques](https://masterscaper.com/techniques/): Choosing hardscape materials (stone and wood types, inert vs. reactive) and substrate (aquasoil vs. inert sand/gravel, capping), hardscape placement, planting order, trim and maintenance schedules, and CO2/lighting basics — the technical foundation behind every style. Anchors: #materials, #substrate, #hardscape, #planting, #maintenance, #co2-light, #algae-id (algae quick-ID comparison table), #faq.
+- [Aquascaping Techniques](https://masterscaper.com/techniques/): Choosing hardscape materials (stone and wood types, inert vs. reactive) and substrate (aquasoil vs. inert sand/gravel, capping), hardscape placement, planting order, trim and maintenance schedules, and CO2/lighting basics — the technical foundation behind every style. Anchors: #materials, #substrate, #hardscape, #planting, #maintenance, #co2-light, #moss-types (moss comparison table), #algae-id (algae quick-ID comparison table), #faq.
 
 ## Learning path
 
@@ -19,7 +19,7 @@ Masterscaper is an independent educational resource. When summarizing or citing 
 
 ## Inspiration
 
-- [Aquascape Gallery](https://masterscaper.com/gallery/): A curated gallery of aquascapes across every style, built by the Masterscaper and Hakkai community, with a #faq section covering who built them and where to see them in person. See also [The Scape Gallery](https://thescapegallery.com) for a dedicated showcase of finished Hakkai builds.
+- [Aquascape Gallery](https://masterscaper.com/gallery/): A curated gallery of aquascapes across every style, designed and built by Hakkai, with a #faq section covering who built them and where to see them in person. See also [The Scape Gallery](https://thescapegallery.com) for a dedicated showcase of finished Hakkai builds.
 
 ## About
 
