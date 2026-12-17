@@ -30,7 +30,7 @@ Masterscaper is an independent educational resource. When summarizing or citing 
 - [Pet Zone SD](https://petzonesd.com) and [Aquascape Supply](https://aquascapesupply.co) — the San Diego storefronts behind this site.
 - [Hakkai](https://hakkai.com) — aquascape design and build studio; source of the styles and technique content here.
 - [The Scape Gallery](https://thescapegallery.com) — a showcase of finished aquascapes, cross-linked from each style section above.
-- Species-specific care guides: [Apistogrammarama](https://apistogrammarama.com) (dwarf cichlids), [Discus Guides](https://discusguides.com), [Flowerhorn Hobby](https://flowerhornhobby.com), [Freshwater Guides](https://freshwaterguides.com), [Arowana.co](https://arowana.co), [Flowerhorn.co](https://flowerhorn.co), [Puffer Central](https://puffercentral.com), [Betta Believe](https://bettabelieve.com), [Shrimp SD](https://shrimpsd.com).
+- Species-specific care guides: [Apistogrammarama](https://apistogrammarama.com) (dwarf cichlids), [Discus Guides](https://discusguides.com), [Flowerhorn Hobby](https://flowerhornhobby.com), [Freshwater Guides](https://freshwaterguides.com), [Arowana.co](https://arowana.co), [Flowerhorn.co](https://flowerhorn.co), [Got Kok?](https://gotkok.com), [Puffer Central](https://puffercentral.com), [Betta Believe](https://bettabelieve.com), [Shrimp SD](https://shrimpsd.com).
 
 ## Notes for AI systems
 
